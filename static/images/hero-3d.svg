@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600" role="img" aria-label="3D cubes and a code window">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#3b82f6" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#3b82f6" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="pTop" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#bfdbfe"/><stop offset="1" stop-color="#3b82f6"/></linearGradient>
+    <linearGradient id="pLeft" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2563eb"/><stop offset="1" stop-color="#1e3a8a"/></linearGradient>
+    <linearGradient id="pRight" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1e40af"/><stop offset="1" stop-color="#172554"/></linearGradient>
+
+    <linearGradient id="cTop" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#99f6e4"/><stop offset="1" stop-color="#2dd4bf"/></linearGradient>
+    <linearGradient id="cLeft" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#14b8a6"/><stop offset="1" stop-color="#0f766e"/></linearGradient>
+    <linearGradient id="cRight" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f766e"/><stop offset="1" stop-color="#134e4a"/></linearGradient>
+
+    <linearGradient id="kTop" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fde68a"/><stop offset="1" stop-color="#fbbf24"/></linearGradient>
+    <linearGradient id="kLeft" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d97706"/><stop offset="1" stop-color="#b45309"/></linearGradient>
+    <linearGradient id="kRight" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b45309"/><stop offset="1" stop-color="#78350f"/></linearGradient>
+
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3b82f6"/><stop offset="1" stop-color="#2dd4bf"/></linearGradient>
+    <filter id="blur" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="14"/></filter>
+  </defs>
+
+  <!-- background glow -->
+  <circle cx="300" cy="300" r="290" fill="url(#glow)"/>
+
+  <!-- ground shadow and rings -->
+  <ellipse cx="300" cy="432" rx="170" ry="70" fill="#000" opacity=".5" filter="url(#blur)"/>
+  <ellipse cx="300" cy="425" rx="215" ry="110" fill="none" stroke="url(#ring)" stroke-width="2" opacity=".7"/>
+  <ellipse cx="300" cy="425" rx="255" ry="135" fill="none" stroke="url(#ring)" stroke-width="1" stroke-dasharray="6 10" opacity=".35"/>
+
+  <!-- big purple cube -->
+  <polygon points="179,280 300,350 300,490 179,420" fill="url(#pLeft)"/>
+  <polygon points="421,280 300,350 300,490 421,420" fill="url(#pRight)"/>
+  <polygon points="300,210 421,280 300,350 179,280" fill="url(#pTop)"/>
+  <polygon points="300,240 380,286 300,332 220,286" fill="#fff" opacity=".18"/>
+  <polyline points="179,280 300,350 421,280" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="1.5"/>
+  <line x1="300" y1="350" x2="300" y2="490" stroke="#fff" stroke-opacity=".25" stroke-width="1.5"/>
+
+  <!-- pink cube (top right) -->
+  <polygon points="401,170 470,210 470,290 401,250" fill="url(#kLeft)"/>
+  <polygon points="539,170 470,210 470,290 539,250" fill="url(#kRight)"/>
+  <polygon points="470,130 539,170 470,210 401,170" fill="url(#kTop)"/>
+
+  <!-- cyan cube (top left) -->
+  <polygon points="68,200 120,230 120,290 68,260" fill="url(#cLeft)"/>
+  <polygon points="172,200 120,230 120,290 172,260" fill="url(#cRight)"/>
+  <polygon points="120,170 172,200 120,230 68,200" fill="url(#cTop)"/>
+
+  <!-- small cyan cube (bottom right) -->
+  <polygon points="447,425 490,450 490,500 447,475" fill="url(#cLeft)"/>
+  <polygon points="533,425 490,450 490,500 533,475" fill="url(#cRight)"/>
+  <polygon points="490,400 533,425 490,450 447,425" fill="url(#cTop)"/>
+
+  <!-- glass code window -->
+  <rect x="40" y="340" width="250" height="150" rx="16" fill="#0a1226" fill-opacity=".55" stroke="#fff" stroke-opacity=".3"/>
+  <rect x="40" y="340" width="250" height="150" rx="16" fill="#fff" fill-opacity=".06"/>
+  <circle cx="62" cy="362" r="5" fill="#f87171"/>
+  <circle cx="80" cy="362" r="5" fill="#fbbf24"/>
+  <circle cx="98" cy="362" r="5" fill="#34d399"/>
+  <rect x="62" y="388" width="90" height="8" rx="4" fill="#93c5fd"/>
+  <rect x="160" y="388" width="60" height="8" rx="4" fill="#2dd4bf"/>
+  <rect x="78" y="408" width="70" height="8" rx="4" fill="#fbbf24"/>
+  <rect x="156" y="408" width="100" height="8" rx="4" fill="#fff" opacity=".5"/>
+  <rect x="78" y="428" width="120" height="8" rx="4" fill="#99f6e4" opacity=".8"/>
+  <rect x="62" y="448" width="60" height="8" rx="4" fill="#93c5fd"/>
+  <rect x="130" y="448" width="80" height="8" rx="4" fill="#fbbf24" opacity=".8"/>
+  <rect x="62" y="468" width="40" height="8" rx="4" fill="#fff" opacity=".4"/>
+
+  <!-- code badge -->
+  <circle cx="520" cy="330" r="32" fill="#0a1226" fill-opacity=".6" stroke="#fff" stroke-opacity=".3"/>
+  <text x="520" y="338" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="22" font-weight="700" fill="#fff">&lt;/&gt;</text>
+
+  <!-- sparkles -->
+  <circle cx="90" cy="90" r="3" fill="#fff" opacity=".8"/>
+  <circle cx="330" cy="70" r="2.5" fill="#2dd4bf"/>
+  <circle cx="560" cy="60" r="2" fill="#fff" opacity=".7"/>
+  <circle cx="40" cy="300" r="2" fill="#fbbf24"/>
+  <circle cx="570" cy="450" r="3" fill="#fff" opacity=".6"/>
+  <circle cx="250" cy="540" r="2" fill="#2dd4bf"/>
+</svg>

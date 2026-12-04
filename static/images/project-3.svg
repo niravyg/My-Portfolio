@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" role="img" aria-label="Portfolio website cover">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1e3a8a"/><stop offset="1" stop-color="#0b1530"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3b82f6"/><stop offset="1" stop-color="#2dd4bf"/></linearGradient>
+    <linearGradient id="bTop" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#bfdbfe"/><stop offset="1" stop-color="#3b82f6"/></linearGradient>
+    <linearGradient id="bLeft" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2563eb"/><stop offset="1" stop-color="#1e3a8a"/></linearGradient>
+    <linearGradient id="bRight" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1e40af"/><stop offset="1" stop-color="#172554"/></linearGradient>
+    <linearGradient id="aTop" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fde68a"/><stop offset="1" stop-color="#fbbf24"/></linearGradient>
+    <linearGradient id="aLeft" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d97706"/><stop offset="1" stop-color="#b45309"/></linearGradient>
+    <linearGradient id="aRight" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b45309"/><stop offset="1" stop-color="#78350f"/></linearGradient>
+    <linearGradient id="tTop" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#99f6e4"/><stop offset="1" stop-color="#2dd4bf"/></linearGradient>
+    <linearGradient id="tLeft" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#14b8a6"/><stop offset="1" stop-color="#0f766e"/></linearGradient>
+    <linearGradient id="tRight" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f766e"/><stop offset="1" stop-color="#134e4a"/></linearGradient>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="30"/></filter>
+  </defs>
+
+  <rect width="640" height="400" fill="url(#bg)"/>
+  <circle cx="570" cy="60" r="90" fill="#fbbf24" opacity=".28" filter="url(#blur)"/>
+  <circle cx="70" cy="350" r="100" fill="#2dd4bf" opacity=".3" filter="url(#blur)"/>
+
+  <!-- browser window -->
+  <rect x="70" y="40" width="500" height="320" rx="18" fill="#0a1226" fill-opacity=".92" stroke="#fff" stroke-opacity=".2"/>
+  <circle cx="94" cy="62" r="5" fill="#f87171"/>
+  <circle cx="112" cy="62" r="5" fill="#fbbf24"/>
+  <circle cx="130" cy="62" r="5" fill="#34d399"/>
+  <rect x="170" y="52" width="260" height="20" rx="10" fill="#fff" fill-opacity=".08"/>
+
+  <!-- site navbar -->
+  <rect x="96" y="88" width="18" height="18" rx="5" fill="url(#accent)"/>
+  <rect x="120" y="93" width="52" height="8" rx="4" fill="#fff" fill-opacity=".8"/>
+  <rect x="360" y="94" width="30" height="6" rx="3" fill="#fff" fill-opacity=".4"/>
+  <rect x="400" y="94" width="30" height="6" rx="3" fill="#fff" fill-opacity=".4"/>
+  <rect x="440" y="94" width="30" height="6" rx="3" fill="#fff" fill-opacity=".4"/>
+  <rect x="488" y="90" width="54" height="14" rx="7" fill="url(#accent)"/>
+  <rect x="90" y="116" width="460" height="1" fill="#fff" fill-opacity=".1"/>
+
+  <!-- hero text -->
+  <rect x="100" y="136" width="112" height="14" rx="7" fill="#22c55e" fill-opacity=".18" stroke="#22c55e" stroke-opacity=".5"/>
+  <circle cx="111" cy="143" r="3" fill="#22c55e"/>
+  <rect x="100" y="162" width="190" height="18" rx="9" fill="#fff" fill-opacity=".92"/>
+  <rect x="100" y="188" width="130" height="18" rx="9" fill="url(#accent)"/>
+  <rect x="100" y="218" width="200" height="7" rx="3.5" fill="#fff" fill-opacity=".3"/>
+  <rect x="100" y="232" width="160" height="7" rx="3.5" fill="#fff" fill-opacity=".2"/>
+  <rect x="100" y="252" width="72" height="20" rx="10" fill="url(#accent)"/>
+  <rect x="182" y="252" width="72" height="20" rx="10" fill="none" stroke="#fff" stroke-opacity=".3"/>
+
+  <!-- 3D cubes -->
+  <polygon points="386,172 430,194 430,244 386,222" fill="url(#bLeft)"/>
+  <polygon points="474,172 430,194 430,244 474,222" fill="url(#bRight)"/>
+  <polygon points="430,150 474,172 430,194 386,172" fill="url(#bTop)"/>
+
+  <polygon points="478,143 500,154 500,181 478,170" fill="url(#aLeft)"/>
+  <polygon points="522,143 500,154 500,181 522,170" fill="url(#aRight)"/>
+  <polygon points="500,132 522,143 500,154 478,143" fill="url(#aTop)"/>
+
+  <polygon points="340,225 360,235 360,260 340,250" fill="url(#tLeft)"/>
+  <polygon points="380,225 360,235 360,260 380,250" fill="url(#tRight)"/>
+  <polygon points="360,215 380,225 360,235 340,225" fill="url(#tTop)"/>
+
+  <!-- bottom cards -->
+  <rect x="100" y="292" width="136" height="48" rx="10" fill="#fff" fill-opacity=".07"/>
+  <circle cx="122" cy="316" r="10" fill="#3b82f6"/>
+  <rect x="142" y="308" width="70" height="7" rx="3.5" fill="#fff" fill-opacity=".6"/>
+  <rect x="142" y="322" width="50" height="6" rx="3" fill="#fff" fill-opacity=".25"/>
+
+  <rect x="252" y="292" width="136" height="48" rx="10" fill="#fff" fill-opacity=".07"/>
+  <circle cx="274" cy="316" r="10" fill="#2dd4bf"/>
+  <rect x="294" y="308" width="70" height="7" rx="3.5" fill="#fff" fill-opacity=".6"/>
+  <rect x="294" y="322" width="50" height="6" rx="3" fill="#fff" fill-opacity=".25"/>
+
+  <rect x="404" y="292" width="136" height="48" rx="10" fill="#fff" fill-opacity=".07"/>
+  <circle cx="426" cy="316" r="10" fill="#fbbf24"/>
+  <rect x="446" y="308" width="70" height="7" rx="3.5" fill="#fff" fill-opacity=".6"/>
+  <rect x="446" y="322" width="50" height="6" rx="3" fill="#fff" fill-opacity=".25"/>
+</svg>

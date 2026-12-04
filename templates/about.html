@@ -1,0 +1,219 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}About | Nirav{% endblock %}
+{% block meta_description %}About Nirav - Computer Engineering student and web developer working with Python and Django.{% endblock %}
+
+{% block content %}
+
+<!-- ================= INTRO ================= -->
+<section class="page-hero">
+    <div class="container">
+        <div class="row align-items-center gy-5">
+
+            <div class="col-lg-5 reveal">
+                <div class="profile-card glass-3d tilt" data-tilt="14">
+                    <!-- Replace profile.svg with your own photo: put profile.jpg in static/images and change the file name here -->
+                    <img class="tilt-pop" src="{% static 'images/profile.jpeg' %}" alt="Nirav">
+                    <div class="profile-badge tilt-pop-sm">
+                        <span class="badge-open"><span class="dot"></span> Available for work</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-7 reveal">
+                <span class="section-tag">About me</span>
+                <h1 class="section-title" style="font-size: clamp(2.2rem, 5vw, 3.4rem);">
+                    I'm <span class="text-gradient">Nirav</span>, a web developer in the making
+                </h1>
+                <p>
+                    I am a Computer Engineering diploma graduate who loves building things for the web.
+                    On the back end I work with <strong class="text-white">Python and Django</strong>
+                    (also Django REST Framework and FastAPI). On the front end I use HTML, CSS, Bootstrap
+                    and JavaScript, and I am now learning React.
+                </p>
+                <p>
+                    I also explore data analysis and machine learning with pandas, NumPy and scikit-learn.
+                    In 2026 I started a part-time B.E. in Computer Engineering, and I learn best by
+                    building real projects.
+                </p>
+                <p>
+                    Right now I am looking for an <strong class="text-white">entry-level web developer role</strong>.
+                    Freelance projects are welcome too.
+                </p>
+
+                <div class="d-flex flex-wrap gap-3 mt-4">
+                    <a href="{% url 'contact' %}" class="btn btn-glow"><i class="bi bi-send me-1"></i> Contact me</a>
+                    <!-- Put your resume PDF in static/files/resume.pdf and use: href="{% static 'files/resume.pdf' %}" -->
+                    <a href="{% static 'files/resume.pdf' %}" class="btn btn-glass"><i class="bi bi-download me-1"></i> Download resume</a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- ================= STATS ================= -->
+<section class="section pb-0">
+    <div class="container">
+        <div class="row g-4 text-center">
+            <div class="col-md-4 reveal">
+                <div class="stat glass-3d tilt" data-tilt="14">
+                    <h3 class="text-gradient tilt-pop" data-count="3" data-suffix="+">0</h3>
+                    <p class="tilt-pop-sm">Projects built</p>
+                </div>
+            </div>
+            <div class="col-md-4 reveal">
+                <div class="stat glass-3d tilt" data-tilt="14">
+                    <h3 class="text-gradient tilt-pop" data-count="10" data-suffix="+">0</h3>
+                    <p class="tilt-pop-sm">Technologies used</p>
+                </div>
+            </div>
+            <div class="col-md-4 reveal">
+                <div class="stat glass-3d tilt" data-tilt="14">
+                    <h3 class="text-gradient tilt-pop">2026</h3>
+                    <p class="tilt-pop-sm">Started my B.E. degree</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- ================= WHAT I DO ================= -->
+<section class="section">
+    <div class="container">
+        <div class="row align-items-center gy-5">
+
+            <div class="col-lg-6 text-center reveal">
+                <img src="{% static 'images/about-3d.svg' %}" alt="Laptop with code and floating cubes" class="about-art">
+            </div>
+
+            <div class="col-lg-6">
+                <div class="reveal mb-4">
+                    <span class="section-tag">What I do</span>
+                    <h2 class="section-title">Things I can <span class="text-gradient">help you with</span></h2>
+                </div>
+
+                <div class="row g-3">
+                    <div class="col-12 reveal">
+                        <div class="service-card glass-3d tilt" data-tilt="8">
+                            <div class="service-icon tilt-pop-sm"><i class="bi bi-server"></i></div>
+                            <h5 class="tilt-pop-sm">Back-end development</h5>
+                            <p class="mb-0 tilt-pop-sm">Django apps with login, database models, CRUD pages and REST APIs.</p>
+                        </div>
+                    </div>
+                    <div class="col-12 reveal">
+                        <div class="service-card glass-3d tilt" data-tilt="8">
+                            <div class="service-icon tilt-pop-sm"><i class="bi bi-window-stack"></i></div>
+                            <h5 class="tilt-pop-sm">Front-end development</h5>
+                            <p class="mb-0 tilt-pop-sm">Responsive pages with Bootstrap, CSS animations and JavaScript.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- ================= SKILLS + 3D CUBE ================= -->
+<section class="section pt-0">
+    <div class="container">
+        <div class="row align-items-center gy-4">
+
+            <div class="col-lg-5 reveal">
+                <div class="cube-scene" title="Hover to pause">
+                    <div class="cube">
+                        <div class="cube-face f-front"><i class="bi bi-filetype-py"></i><span>Python</span></div>
+                        <div class="cube-face f-back"><i class="bi bi-github"></i><span>GitHub</span></div>
+                        <div class="cube-face f-right"><span class="big">Dj</span><span>Django</span></div>
+                        <div class="cube-face f-left"><i class="bi bi-filetype-html"></i><span>HTML</span></div>
+                        <div class="cube-face f-top"><i class="bi bi-filetype-css"></i><span>CSS</span></div>
+                        <div class="cube-face f-bottom"><i class="bi bi-git"></i><span>Git</span></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-7 reveal">
+                <span class="section-tag">Toolbox</span>
+                <h2 class="section-title">My <span class="text-gradient">skills</span></h2>
+
+                <div class="pill-group">
+                    <h6>Back-end</h6>
+                    <span class="pill"><i class="bi bi-check2-circle"></i> Python</span>
+                    <span class="pill"><i class="bi bi-check2-circle"></i> Django</span>
+                    <span class="pill"><i class="bi bi-check2-circle"></i> Django REST Framework</span>
+
+                    <h6>Front-end</h6>
+                    <span class="pill"><i class="bi bi-check2-circle"></i> HTML</span>
+                    <span class="pill"><i class="bi bi-check2-circle"></i> CSS</span>
+
+                    <h6>Tools</h6>
+                    <span class="pill"><i class="bi bi-check2-circle"></i> Git</span>
+                    <span class="pill"><i class="bi bi-check2-circle"></i> GitHub</span>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- ================= TIMELINE ================= -->
+<section class="section pt-0">
+    <div class="container">
+        <div class="text-center mb-5 reveal">
+            <span class="section-tag">Journey</span>
+            <h2 class="section-title">My <span class="text-gradient">path so far</span></h2>
+        </div>
+
+        <div class="row justify-content-center">
+            <div class="col-lg-8 reveal">
+                <div class="timeline">
+
+                    <div class="timeline-item">
+                        <span class="when">Completed</span>
+                        <h5>Diploma in Computer Engineering</h5>
+                        <p>Built my base in programming and computer engineering fundamentals.</p>
+                    </div>
+
+                    <div class="timeline-item">
+                        <span class="when">Self-learning</span>
+                        <h5>Web development with Python</h5>
+                        <p>Python, Django, Django REST Framework, FastAPI, HTML, CSS, Bootstrap, JavaScript, Git and GitHub. Now learning React.</p>
+                    </div>
+
+                    <div class="timeline-item">
+                        <span class="when">2026 &ndash; Present</span>
+                        <h5>B.E. in Computer Engineering (part-time)</h5>
+                        <p>Neotech Institute of Technology, Vadodara.</p>
+                    </div>
+
+                    <div class="timeline-item">
+                        <span class="when">Today</span>
+                        <h5>Building projects and looking for my first role</h5>
+                        <p>Working on real projects like this portfolio and looking for an entry-level web developer job.</p>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- ================= CALL TO ACTION ================= -->
+<section class="section pt-0">
+    <div class="container reveal">
+        <div class="cta-card glass">
+            <h2>Want to work together? <span class="text-gradient">Say hello!</span></h2>
+            <p class="mx-auto mb-4" style="max-width: 520px;">I reply to every message. Tell me about your idea or your job opening.</p>
+            <a href="{% url 'contact' %}" class="btn btn-glow btn-lg"><i class="bi bi-envelope me-2"></i> Contact me</a>
+        </div>
+    </div>
+</section>
+
+{% endblock %}

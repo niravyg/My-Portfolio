@@ -1,0 +1,197 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Nirav | Python and Django Developer{% endblock %}
+{% block meta_description %}Hi, I'm Nirav. I build clean, fast websites with Python, Django and modern front-end tools.{% endblock %}
+
+{% block content %}
+
+<!-- ================= HERO ================= -->
+<section class="hero">
+    <div class="container">
+        <div class="row align-items-center gy-5">
+
+            <div class="col-lg-6 reveal">
+                <span class="badge-open"><span class="dot"></span> Open to work &middot; Entry-level Web Developer</span>
+
+                <h1 class="hero-title">Hi, I'm <span class="text-gradient">Nirav</span></h1>
+                <h2 class="hero-sub">
+                    I build <span id="typed" data-words='["Django websites","REST APIs","clean user interfaces","things for the web"]'></span><span class="caret"></span>
+                </h2>
+
+                <p class="mt-3 mb-4" style="max-width: 520px;">
+                    I turn ideas into fast, good-looking websites using Python, Django and
+                    modern front-end tools. Always learning, always building.
+                </p>
+
+                <div class="btn-row d-flex flex-wrap gap-3 mb-4">
+                    <a href="#projects" class="btn btn-glow">View my work <i class="bi bi-arrow-right ms-1"></i></a>
+                    <a href="{% url 'contact' %}" class="btn btn-glass"><i class="bi bi-envelope me-1"></i> Contact me</a>
+                </div>
+
+                <div class="social-row">
+                    <a href="https://github.com/niravyg" target="_blank" rel="noopener" aria-label="GitHub"><i class="bi bi-github"></i></a>
+                    <a href="https://www.linkedin.com/in/your-username" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                    <a href="mailto:your-email@example.com" aria-label="Email"><i class="bi bi-envelope-fill"></i></a>
+                </div>
+            </div>
+
+            <div class="col-lg-6 reveal">
+                <div class="hero-visual">
+                    <div class="hero-3d tilt" data-tilt="14">
+                        <img src="{% static 'images/hero-3d.svg' %}" alt="3D cubes and a code window" class="hero-img">
+                        <span class="float-chip chip-1"><i class="bi bi-filetype-py"></i> Python</span>
+                        <span class="float-chip chip-2"><i class="bi bi-braces"></i> Django</span>
+                        <span class="float-chip chip-3"><i class="bi bi-git"></i> Git</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- ================= SKILLS ================= -->
+<section class="section" id="skills">
+    <div class="container">
+        <div class="text-center mb-5 reveal">
+            <span class="section-tag">Skills</span>
+            <h2 class="section-title">Tech I <span class="text-gradient">work with</span></h2>
+            <p>Move your mouse over the cards.</p>
+        </div>
+
+        <!-- Logos come from the devicon CDN (needs internet). Download them into static/images if you want offline use. -->
+        <div class="row g-4 justify-content-center">
+
+            <div class="col-6 col-md-4 col-lg-2 reveal">
+                <div class="skill-tile glass-3d tilt" data-tilt="18">
+                    <img class="tilt-pop" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python">
+                    <h6 class="tilt-pop-sm">Python</h6>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-2 reveal">
+                <div class="skill-tile glass-3d tilt" data-tilt="18">
+                    <img class="tilt-pop invert-white" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" alt="Django">
+                    <h6 class="tilt-pop-sm">Django</h6>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-2 reveal">
+                <div class="skill-tile glass-3d tilt" data-tilt="18">
+                    <img class="tilt-pop" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5">
+                    <h6 class="tilt-pop-sm">HTML5</h6>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-2 reveal">
+                <div class="skill-tile glass-3d tilt" data-tilt="18">
+                    <img class="tilt-pop" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3">
+                    <h6 class="tilt-pop-sm">CSS3</h6>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-2 reveal">
+                <div class="skill-tile glass-3d tilt" data-tilt="18">
+                    <img class="tilt-pop" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git">
+                    <h6 class="tilt-pop-sm">Git</h6>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-2 reveal">
+                <div class="skill-tile glass-3d tilt" data-tilt="18">
+                    <img class="tilt-pop invert-white" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub">
+                    <h6 class="tilt-pop-sm">GitHub</h6>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- ================= PROJECTS ================= -->
+<section class="section" id="projects">
+    <div class="container">
+        <div class="text-center mb-5 reveal">
+            <span class="section-tag">Portfolio</span>
+            <h2 class="section-title">Featured <span class="text-gradient">Projects</span></h2>
+            <p>A few things I have built while learning. Change the text and links to your own.</p>
+        </div>
+
+        <div class="row g-4">
+
+            <!-- Project 1 -->
+            <div class="col-md-6 col-lg-4 reveal">
+                <article class="project-card glass-3d tilt" data-tilt="10">
+                    <div class="project-thumb tilt-pop-sm">
+                        <img src="{% static 'images/project-1.svg' %}" alt="Tweet app preview">
+                    </div>
+                    <div class="project-body tilt-pop-sm">
+                        <h5>Tweet App</h5>
+                        <p>A Twitter-style social app with login, create / edit / delete tweets, image upload and search.</p>
+                        <div class="tags"><span>Django</span><span>Auth</span><span>CRUD</span><span>Bootstrap</span></div>
+                        <div class="d-flex gap-2 mt-2">
+                            <a href="https://github.com/niravyg/Tweet" target="_blank" rel="noopener" class="btn btn-glass btn-sm"><i class="bi bi-github me-1"></i> Code</a>
+                            <a href="#" class="btn btn-glow btn-sm">Live demo</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="col-md-6 col-lg-4 reveal">
+                <article class="project-card glass-3d tilt" data-tilt="10">
+                    <div class="project-thumb tilt-pop-sm">
+                        <img src="{% static 'images/project-2.svg' %}" alt="Resume checker preview">
+                    </div>
+                    <div class="project-body tilt-pop-sm">
+                        <h5>Resume Checker</h5>
+                        <p>A web app that reads a resume and shows a score with simple tips to improve it.</p>
+                        <div class="tags"><span>Django</span><span>Python</span><span>Text analysis</span></div>
+                        <div class="d-flex gap-2 mt-2">
+                            <a href="#" class="btn btn-glass btn-sm"><i class="bi bi-github me-1"></i> Code</a>
+                            <a href="#" class="btn btn-glow btn-sm">Live demo</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+            <!-- Project 3 -->
+            <div class="col-md-6 col-lg-4 reveal">
+                <article class="project-card glass-3d tilt" data-tilt="10">
+                    <div class="project-thumb tilt-pop-sm">
+                        <img src="{% static 'images/project-3.svg' %}" alt="Portfolio website preview">
+                    </div>
+                    <div class="project-body tilt-pop-sm">
+                        <h5>Portfolio Website</h5>
+                        <p>This portfolio website: a 3D glass-style design with a Django contact form that saves messages.</p>
+                        <div class="tags"><span>Django</span><span>Forms</span><span>Templates</span><span>CSS</span></div>
+                        <div class="d-flex gap-2 mt-2">
+                            <a href="#" class="btn btn-glass btn-sm"><i class="bi bi-github me-1"></i> Code</a>
+                            <a href="#" class="btn btn-glow btn-sm">Live demo</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- ================= CALL TO ACTION ================= -->
+<section class="section pt-0">
+    <div class="container reveal">
+        <div class="cta-card glass">
+            <h2>Have a project or a job opening? <span class="text-gradient">Let's talk.</span></h2>
+            <p class="mx-auto mb-4" style="max-width: 560px;">
+                I am looking for an entry-level web developer role and also open to freelance work.
+            </p>
+            <a href="{% url 'contact' %}" class="btn btn-glow btn-lg"><i class="bi bi-send me-2"></i> Get in touch</a>
+        </div>
+    </div>
+</section>
+
+{% endblock %}

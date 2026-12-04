@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" role="img" aria-label="Resume checker cover">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#064e3b"/><stop offset="1" stop-color="#0f766e"/></linearGradient>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="30"/></filter>
+  </defs>
+  <rect width="640" height="400" fill="url(#bg)"/>
+  <circle cx="570" cy="330" r="100" fill="#34d399" opacity=".3" filter="url(#blur)"/>
+  <circle cx="70" cy="50" r="90" fill="#2dd4bf" opacity=".3" filter="url(#blur)"/>
+
+  <rect x="70" y="40" width="500" height="320" rx="18" fill="#0b1b24" fill-opacity=".88" stroke="#fff" stroke-opacity=".2"/>
+
+  <!-- resume paper -->
+  <rect x="100" y="75" width="190" height="265" rx="10" fill="#f8fafc"/>
+  <circle cx="128" cy="105" r="16" fill="#94a3b8"/>
+  <rect x="152" y="96" width="90" height="9" rx="4" fill="#475569"/>
+  <rect x="152" y="112" width="60" height="7" rx="3.5" fill="#94a3b8"/>
+  <rect x="116" y="145" width="100" height="8" rx="4" fill="#0f766e"/>
+  <rect x="112" y="157" width="166" height="16" rx="4" fill="#22c55e" opacity=".25"/>
+  <rect x="116" y="162" width="158" height="6" rx="3" fill="#cbd5e1"/>
+  <rect x="116" y="178" width="140" height="6" rx="3" fill="#cbd5e1"/>
+  <rect x="116" y="192" width="150" height="6" rx="3" fill="#cbd5e1"/>
+  <rect x="116" y="217" width="80" height="8" rx="4" fill="#0f766e"/>
+  <rect x="116" y="234" width="158" height="6" rx="3" fill="#cbd5e1"/>
+  <rect x="116" y="248" width="120" height="6" rx="3" fill="#cbd5e1"/>
+  <rect x="116" y="262" width="150" height="6" rx="3" fill="#cbd5e1"/>
+  <rect x="116" y="287" width="70" height="8" rx="4" fill="#0f766e"/>
+  <rect x="116" y="304" width="150" height="6" rx="3" fill="#cbd5e1"/>
+  <rect x="116" y="318" width="110" height="6" rx="3" fill="#cbd5e1"/>
+
+  <!-- score ring -->
+  <circle cx="440" cy="140" r="52" fill="none" stroke="#fff" stroke-opacity=".12" stroke-width="14"/>
+  <circle cx="440" cy="140" r="52" fill="none" stroke="#34d399" stroke-width="14" stroke-linecap="round" stroke-dasharray="268 327" transform="rotate(-90 440 140)"/>
+  <text x="440" y="150" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="700" fill="#fff">82</text>
+  <text x="440" y="170" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#fff" fill-opacity=".6">SCORE</text>
+
+  <!-- checklist -->
+  <circle cx="345" cy="232" r="10" fill="#22c55e"/>
+  <path d="M340 232 L344 236 L351 228" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="366" y="227" width="150" height="10" rx="5" fill="#fff" fill-opacity=".35"/>
+
+  <circle cx="345" cy="268" r="10" fill="#22c55e"/>
+  <path d="M340 268 L344 272 L351 264" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="366" y="263" width="110" height="10" rx="5" fill="#fff" fill-opacity=".35"/>
+
+  <circle cx="345" cy="304" r="10" fill="#f59e0b"/>
+  <path d="M340 304 L344 308 L351 300" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="366" y="299" width="130" height="10" rx="5" fill="#fff" fill-opacity=".35"/>
+</svg>
